@@ -1,0 +1,4 @@
+- insert:
+    - id: ai-video-studio
+      name: dsh-ai-video-studio
+      config: {}

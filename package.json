@@ -1,0 +1,40 @@
+{
+  "name": "dsh-ai-video-studio",
+  "version": "0.1.0",
+  "description": "一句话剧本进，成品视频出：把豆包/千问/即梦/WorkBuddy 的生图生视频能力、FFmpeg 剪辑、BGM 与配音串成一条可断点续跑的制片流水线。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "icon.svg",
+  "files": [
+    "index.js",
+    "providers.js",
+    "volc-sign.js",
+    "project.js",
+    "media.js",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "test"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "video",
+    "text-to-video",
+    "text-to-image"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

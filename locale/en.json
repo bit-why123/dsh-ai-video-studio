@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "AI Video Studio",
+    "description": "Script in, finished film out: Doubao / Qwen / Jimeng / WorkBuddy image and video generation plus automatic editing, music and voice-over.",
+    "detail": "Chains four backends' image and video generation, FFmpeg editing, BGM mixing and voice-over into a resumable production pipeline. Every shot's state lives on disk, so any stage can be re-run on its own without paying twice for what already succeeded."
+  },
+  "tools": {
+    "studio_start": { "title": "Create project", "description": "Write the script to disk, return the project name and next step" },
+    "studio_storyboard": { "title": "Write storyboard", "description": "Persist the optimized shot list and generate storyboard.md" },
+    "studio_image": { "title": "Generate keyframes", "description": "Per-shot image generation, single test shot or batch" },
+    "studio_video": { "title": "Generate video", "description": "Turn the keyframe into video, image-to-video or text-to-video" },
+    "studio_voice": { "title": "Voice-over", "description": "Local TTS, cloud TTS, or your own recording" },
+    "studio_assemble": { "title": "Assemble film", "description": "Normalize, concat, mix BGM, attach voice-over, write SRT" },
+    "studio_status": { "title": "Status", "description": "Read-only progress report for every shot" }
+  },
+  "config": {
+    "doubaoApiKey": { "title": "Doubao / Ark API key", "description": "ARK_API_KEY from the Volcengine Ark console" },
+    "doubaoBaseUrl": { "title": "Ark base URL", "description": "Leave empty for the official default" },
+    "qianwenApiKey": { "title": "Qwen / Bailian API key", "description": "DASHSCOPE_API_KEY, starts with sk-" },
+    "qianwenBaseUrl": { "title": "DashScope base URL", "description": "Leave empty for the official default" },
+    "jimengAccessKeyId": { "title": "Jimeng access key id", "description": "AK of the Volcengine visual platform" },
+    "jimengSecretAccessKey": { "title": "Jimeng secret access key", "description": "Matching SK" },
+    "jimengRegion": { "title": "Jimeng region", "description": "Defaults to cn-north-1" },
+    "jimengBaseUrl": { "title": "Jimeng base URL", "description": "Leave empty for the official default" },
+    "defaultAspect": { "title": "Default aspect", "description": "16:9 / 9:16 / 1:1 / 4:3 / 3:4" },
+    "defaultSeconds": { "title": "Default shot seconds", "description": "Used when a shot has no duration" },
+    "ffmpegPath": { "title": "ffmpeg path", "description": "Leave empty to use PATH" },
+    "workspace": { "title": "Project root", "description": "Leave empty to use the current working directory" }
+  }
+}

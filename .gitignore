@@ -1,0 +1,7 @@
+node_modules/
+.gui-bridge/.tmp/
+gui-bridge/.tmp/
+gui-bridge/out/
+.ai-video/
+*.log
+.DS_Store

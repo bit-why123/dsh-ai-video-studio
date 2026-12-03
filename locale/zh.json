@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "AI 视频流水线",
+    "description": "一句话剧本进，成品视频出：豆包 / 千问 / 即梦 / WorkBuddy 生图生视频 + 自动剪辑、配乐、配音。",
+    "detail": "把四家后端的生图与生视频能力、FFmpeg 剪辑、BGM 混音和配音串成一条可断点续跑的制片流水线。每一镜的状态都落在磁盘上，任何一步失败都能单独重跑，不会把已经付过钱的部分重头再烧一遍。"
+  },
+  "tools": {
+    "studio_start": {
+      "title": "建制片工程",
+      "description": "把剧本写进磁盘，返回工程名与下一步"
+    },
+    "studio_storyboard": {
+      "title": "写分镜表",
+      "description": "把优化后的分镜写回工程并生成 storyboard.md"
+    },
+    "studio_image": {
+      "title": "生首帧图",
+      "description": "按镜生图，可单镜试跑或批量"
+    },
+    "studio_video": {
+      "title": "生视频",
+      "description": "把首帧图做成视频，图生视频或文生视频"
+    },
+    "studio_voice": {
+      "title": "配音",
+      "description": "本地 TTS / 云端 TTS / 用户自录，三选一"
+    },
+    "studio_assemble": {
+      "title": "合成成片",
+      "description": "规整、拼接、混 BGM、贴配音、出 SRT"
+    },
+    "studio_status": {
+      "title": "看进度",
+      "description": "只读磁盘，报告每一镜到哪一步了"
+    }
+  },
+  "config": {
+    "doubaoApiKey": { "title": "豆包 / 火山方舟 API Key", "description": "ARK_API_KEY，方舟控制台生成" },
+    "doubaoBaseUrl": { "title": "方舟 Base URL", "description": "留空用官方默认" },
+    "qianwenApiKey": { "title": "通义千问 / 百炼 API Key", "description": "DASHSCOPE_API_KEY，sk- 开头" },
+    "qianwenBaseUrl": { "title": "DashScope Base URL", "description": "留空用官方默认" },
+    "jimengAccessKeyId": { "title": "即梦 AccessKey ID", "description": "火山引擎视觉智能平台的 AK" },
+    "jimengSecretAccessKey": { "title": "即梦 Secret Access Key", "description": "配套的 SK" },
+    "jimengRegion": { "title": "即梦地域", "description": "默认 cn-north-1" },
+    "jimengBaseUrl": { "title": "即梦 Base URL", "description": "留空用官方默认" },
+    "defaultAspect": { "title": "默认画幅", "description": "16:9 / 9:16 / 1:1 / 4:3 / 3:4" },
+    "defaultSeconds": { "title": "每镜默认秒数", "description": "分镜没写秒数时用这个" },
+    "ffmpegPath": { "title": "ffmpeg 路径", "description": "留空走 PATH" },
+    "workspace": { "title": "工程根目录", "description": "留空用当前工作目录" }
+  }
+}
