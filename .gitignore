@@ -5,3 +5,9 @@ gui-bridge/out/
 .ai-video/
 *.log
 .DS_Store
+
+# runtime artifacts
+.ai-video/
+gui-bridge/.tmp/
+gui-bridge/out/
+.probe/
